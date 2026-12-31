@@ -16,5 +16,4 @@ An interactive Power BI reporting project analyzing Walmart sales performance, p
 3. Open — <a href= "https://github.com/MORE-ANALYTICS01/Walmart-Customer-Purchase-Behavior-Analysis/blob/main/Walmat%20project.pbix">Power BI file</a>
 4. If prompted for data source credentials or file paths, update the source reference in **Transform Data → Data Source Settings** and click **Refresh**.
 ## Notes & Limitations
-- Dataset refresh may require local access to the underlying source file unless data is imported and privacy rules permit sharing.
 - Review measure definitions and report tabs in Power BI Desktop before using figures in external presentations.
