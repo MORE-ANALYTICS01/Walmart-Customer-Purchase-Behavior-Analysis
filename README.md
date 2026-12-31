@@ -7,9 +7,9 @@ An interactive Power BI reporting project analyzing Walmart sales performance, p
 - **Interactive Filtering:** Slicers for slicing performance across time periods, locations, categories, and operational attributes.
 - **Trend & Breakdown Visuals:** Time-series and category comparisons to highlight top-performing segments and seasonal shifts.
 ## Repository Contents
-- `https://github.com/MORE-ANALYTICS01/Walmart-Customer-Purchase-Behavior-Analysis/blob/main/Walmat%20project.pbix` — Source Power BI report and semantic model.
-- `https://github.com/MORE-ANALYTICS01/Walmart-Customer-Purchase-Behavior-Analysis/blob/main/Walmart%20Dashboard.png` — Exported dashboard screenshot for documentation.
-- `https://github.com/MORE-ANALYTICS01/Walmart-Customer-Purchase-Behavior-Analysis/blob/main/Walmat.csv` — Sample or anonymized dataset (verify licensing/privacy before sharing).
+- Source Power BI report — <a href= "https://github.com/MORE-ANALYTICS01/Walmart-Customer-Purchase-Behavior-Analysis/blob/main/Walmat%20project.pbix">Power BI file</a>
+- Exported dashboard screenshot for documentation — <a href= "https://github.com/MORE-ANALYTICS01/Walmart-Customer-Purchase-Behavior-Analysis/blob/main/Walmart%20Dashboard.png">Dashboard Screenshot</a>
+- Sample Dataset — <a href= "https://github.com/MORE-ANALYTICS01/Walmart-Customer-Purchase-Behavior-Analysis/blob/main/Walmat.csv">Sample Dataset</a>
 ## How to View
 1. Install **Power BI Desktop** (Windows).
 2. Clone or download this repository.
